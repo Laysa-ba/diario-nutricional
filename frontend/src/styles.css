@@ -1,0 +1,59 @@
+:root {
+  --bg-page: #F7F5F0;
+  --bg-card: #FFFFFF;
+  --bg-soft: #F2F0EA;
+  --bg-sage-soft: #E9ECE4;
+
+  --brand: #3A4B2E;
+  --brand-hover: #2E3C24;
+  --brand-bar: #7D916A;
+
+  --macro-prot: #6F8653;
+  --macro-carb: #B08D3D;
+  --macro-gord: #9E604A;
+
+  --text-main: #23261F;
+  --text-muted: #6C7066;
+  --text-light: #8A8E83;
+
+  --border: #E5E2D9;
+  --border-strong: #D4D0C5;
+  --danger: #A64234;
+  --danger-bg: #FBF1EF;
+
+  --shadow-card: 0 2px 10px rgba(35, 38, 31, 0.04);
+  --shadow-modal: 0 20px 50px rgba(35, 38, 31, 0.16);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--bg-page);
+  color: var(--text-main);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  line-height: 1.45;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: var(--brand);
+  box-shadow: 0 0 0 3px rgba(58, 75, 46, 0.1);
+}

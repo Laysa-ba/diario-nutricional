@@ -1,0 +1,15 @@
+# .NET / C#
+backend/bin/
+backend/obj/
+.vs/
+*.user
+
+# Banco de dados SQLite local
+backend/*.db
+backend/*.db-shm
+backend/*.db-wal
+
+# Angular / Node
+frontend/node_modules/
+frontend/dist/
+frontend/.angular/
