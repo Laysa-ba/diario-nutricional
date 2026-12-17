@@ -64,3 +64,4 @@ C:\Projetos\diario-nutricional\backend\obj\Debug\net10.0\refint\backend.dll
 C:\Projetos\diario-nutricional\backend\obj\Debug\net10.0\backend.pdb
 C:\Projetos\diario-nutricional\backend\obj\Debug\net10.0\backend.genruntimeconfig.cache
 C:\Projetos\diario-nutricional\backend\obj\Debug\net10.0\ref\backend.dll
+C:\Projetos\diario-nutricional\backend\obj\Debug\net10.0\backend.sourcelink.json
